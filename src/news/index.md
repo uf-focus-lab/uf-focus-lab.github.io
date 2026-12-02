@@ -8,6 +8,11 @@ import Item from "./Item.vue";
 </script>
 
 ## 2026
+@12/02
+FOCUS lab awarded a grant on fast Raman spectroscopy through a DARPA-funded project!
+
+@12/01
+Dr. Koppal will be a lead area chair for CVPR 2027.
 
 @11/02
 Our ICCP paper "FoveaCam Duo: Foveated Stereo for Standoff Depth Sensing" was accepted to IEEE T-PAMI! Congrats to Yuxuan, Jacob and all the authors.
