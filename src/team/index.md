@@ -73,6 +73,14 @@ Jacob graduated from Louisiana State University in 2024 with a B.S. in Computer 
 Thiago Cuevas holds a Bachelor’s degree in Control and Automation Engineering from the Universidade Federal de Uberlândia, Brazil, and is currently pursuing a Ph.D. in Electrical Engineering at the University of Florida. Prior to joining the FOCUS Lab, he worked in research and development in Robotics, Computer Vision, and Embedded Systems, having experience in both software and hardware design. His current research focuses on collision prediction algorithms and computational imaging.
 </People>
 
+## Master's Students
+
+### Kurt Riegl
+
+<People name="Kurt Riegl" image="kurt-riegl" :links="{email: 'mailto:kriegl418@gmail.com', GitHub: 'https://github.com/kriegl418', LinkedIn: 'https://www.linkedin.com/in/kurt-riegl'}">
+Kurt is pursuing an M.S. in Electrical and Computer Engineering at the University of Florida, after earning his B.S. in Electrical Engineering from Purdue University in 2025. His interests are robust computer vision, edge AI for difficult environments, and sim-to-real transfer. His current research focuses on autonomous subsea cable inspection and real-time 3D reconstruction.
+</People>
+
 ## Undergraduate Students
 
 ### Aryan Thakur
