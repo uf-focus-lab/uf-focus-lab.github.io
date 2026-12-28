@@ -70,7 +70,7 @@ Jacob graduated from Louisiana State University in 2024 with a B.S. in Computer 
 ### Thiago Cuevas
 
 <People name="Thiago Cuevas" image="thiago-cuevas" :links="{email: 'mailto:tcuevasmestanza@ufl.edu', GitHub: 'https://github.com/thiagofcm', LinkedIn: 'https://www.linkedin.com/in/thiago-cuevas/'}">
-Thiago Cuevas holds a Bachelor’s degree in Control and Automation Engineering from the Universidade Federal de Uberlândia, Brazil, and is currently pursuing a Ph.D. in Electrical Engineering at the University of Florida. Prior to joining the FOCUS Lab, he worked in research and development in Robotics, Computer Vision, and Embedded Systems, having experience in both software and hardware design. His current research focuses on collision prediction algorithms and computational imaging.
+Thiago Cuevas holds a Bachelor’s degree in Control and Automation Engineering from the Universidade Federal de Uberlândia, Brazil, and is currently pursuing a Ph.D. in Electrical and Computer Engineering at the University of Florida. His research interests include active perception for robotics, reinforcement learning, and computational imaging, with a particular focus on efficient perception for autonomous systems.
 </People>
 
 ## Master's Students
